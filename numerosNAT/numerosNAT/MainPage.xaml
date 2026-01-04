@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="numerosNAT.MainPage">
+
+    <StackLayout>
+        <Frame BackgroundColor="Aqua" 
+               Padding="25" 
+               Margin="15" 
+               CornerRadius="250">
+
+            <Label Text="Números naturales del 1 al 100" 
+                   HorizontalTextAlignment="Center" 
+                   TextColor="Black" 
+                   FontSize="25"/>
+        </Frame>
+        <ListView x:Name="NaturalesList">
+            <ListView.ItemTemplate>
+                <DataTemplate>
+                    <ViewCell>
+                        <Frame Padding="5" Margin="5" BackgroundColor="White" CornerRadius="10">
+                            <Label Text="{Binding .}" 
+                           FontSize="18" 
+                           TextColor="DarkBlue" />
+                            <!-- Aquí cambias el color -->
+                        </Frame>
+                    </ViewCell>
+                </DataTemplate>
+            </ListView.ItemTemplate>
+        </ListView>
+        <!-- <ListView x:Name="NaturalesList" />  -->
+
+    </StackLayout>
+
+</ContentPage>

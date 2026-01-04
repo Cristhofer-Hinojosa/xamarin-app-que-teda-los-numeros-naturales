@@ -1,0 +1,15 @@
+C:\Users\nanci\source\repos\numerosNAT\numerosNAT\numerosNAT\bin\Debug\netstandard2.0\numerosNAT.deps.json
+C:\Users\nanci\source\repos\numerosNAT\numerosNAT\numerosNAT\bin\Debug\netstandard2.0\numerosNAT.dll
+C:\Users\nanci\source\repos\numerosNAT\numerosNAT\numerosNAT\bin\Debug\netstandard2.0\ref\numerosNAT.dll
+C:\Users\nanci\source\repos\numerosNAT\numerosNAT\numerosNAT\bin\Debug\netstandard2.0\numerosNAT.pdb
+C:\Users\nanci\source\repos\numerosNAT\numerosNAT\numerosNAT\obj\Debug\netstandard2.0\numerosNAT.csproj.AssemblyReference.cache
+C:\Users\nanci\source\repos\numerosNAT\numerosNAT\numerosNAT\obj\Debug\netstandard2.0\numerosNAT.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nanci\source\repos\numerosNAT\numerosNAT\numerosNAT\obj\Debug\netstandard2.0\App.xaml.g.cs
+C:\Users\nanci\source\repos\numerosNAT\numerosNAT\numerosNAT\obj\Debug\netstandard2.0\MainPage.xaml.g.cs
+C:\Users\nanci\source\repos\numerosNAT\numerosNAT\numerosNAT\obj\Debug\netstandard2.0\numerosNAT.AssemblyInfoInputs.cache
+C:\Users\nanci\source\repos\numerosNAT\numerosNAT\numerosNAT\obj\Debug\netstandard2.0\numerosNAT.AssemblyInfo.cs
+C:\Users\nanci\source\repos\numerosNAT\numerosNAT\numerosNAT\obj\Debug\netstandard2.0\numerosNAT.csproj.CoreCompileInputs.cache
+C:\Users\nanci\source\repos\numerosNAT\numerosNAT\numerosNAT\obj\Debug\netstandard2.0\XamlC.stamp
+C:\Users\nanci\source\repos\numerosNAT\numerosNAT\numerosNAT\obj\Debug\netstandard2.0\numerosNAT.dll
+C:\Users\nanci\source\repos\numerosNAT\numerosNAT\numerosNAT\obj\Debug\netstandard2.0\refint\numerosNAT.dll
+C:\Users\nanci\source\repos\numerosNAT\numerosNAT\numerosNAT\obj\Debug\netstandard2.0\numerosNAT.pdb
